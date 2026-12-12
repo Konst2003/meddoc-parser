@@ -6,13 +6,16 @@ app = FastAPI(title="MedDocParser", version="0.1.0")
 
 ALLOWED_EXTENSIONS = {".jpg", ".jpeg", ".png", ".pdf"}
 
+
 @app.get("/")
 async def root():
     return {"service": "MedDocParser", "status": "running"}
 
+
 @app.get("/health")
 async def health():
     return {"status": "ok"}
+
 
 @app.post("/documents/upload")
 async def upload_document(file: UploadFile = File(...)):
