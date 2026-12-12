@@ -19,3 +19,11 @@
 - Do not develop directly in main
 - Merge feature branches using a merge commit
 - Delete the working branch after successful merge
+
+## GitHub Pull Request workflow
+
+1. Создать отдельную ветку для задачи от актуальной main.
+2. Внести изменения и сохранить их отдельным коммитом.
+3. Отправить рабочую ветку в удалённый репозиторий GitHub.
+4. Создать Pull Request слияния в main.
+5. Проверить изменения и выполнить слияние после проверки.
